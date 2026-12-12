@@ -38,6 +38,7 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .wrap { width: 100%; max-width: 88rem; margin: 0 auto; padding-inline: clamp(1rem, 3vw, 2.25rem); }
 main.wrap { padding-top: 2.25rem; padding-bottom: 4rem; }
 main.narrow { max-width: 46rem; }
+main.wide { max-width: 56rem; }
 
 /* ---------- En-tête fixe ---------- */
 .site-header { position: sticky; top: 0; z-index: 50; background: var(--bg); border-bottom: 1px solid var(--line); }
@@ -85,13 +86,15 @@ h3 { font-size: 1.4rem; margin: 1.6rem 0 .4rem; }
 .prose blockquote p { margin: .3rem 0; }
 
 .hero { margin: 0 0 1.5rem; }
-.hero img { display: block; width: 100%; border: 1px solid var(--line); }
+.hero img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border: 1px solid var(--line); }
 
-.fiche { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); padding: 1.1rem 1.25rem; margin: 0 0 2rem; }
+.fiche { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); padding: 1.1rem 1.25rem; margin: 2.5rem 0 0; }
+.fiche h2 { margin: 0 0 .75rem; font-size: 1.5rem; }
 .fiche p { margin: 0; }
 .fiche-marque { font-family: var(--head); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-size: 1rem; }
 .fiche-modele { font-family: var(--head); font-weight: 700; font-size: 2rem; line-height: 1.1; }
-.fiche-prix { font-family: var(--head); font-size: 1.4rem; color: var(--accent); margin-top: .25rem; }
+.fiche-ref { color: var(--muted); font-size: 1rem; }
+.fiche-prix { font-family: var(--head); font-size: 1.4rem; color: var(--accent); margin-top: 1rem; padding-top: .8rem; border-top: 1px solid var(--line); }
 .fiche dl { display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1.25rem; margin: 1rem 0 0; padding-top: .8rem; border-top: 1px solid var(--line); font-size: 1rem; }
 .fiche dt { color: var(--muted); }
 .fiche dd { margin: 0; font-weight: 600; }
@@ -110,6 +113,23 @@ h3 { font-size: 1.4rem; margin: 1.6rem 0 .4rem; }
 .verdict p { margin: .4rem 0 0; }
 .verdict .note { font-family: var(--head); font-weight: 700; font-size: 3rem; line-height: 1; color: var(--accent); margin: 0 0 .5rem; }
 .verdict .note span { font-size: 1.4rem; color: var(--muted); }
+
+/* ---------- Page d'article : sous-titre, métadonnées, sources, à lire aussi ---------- */
+.deck { font-size: 1.35rem; line-height: 1.4; color: var(--muted); margin: 0 0 1.5rem; max-width: 44rem; }
+.meta-grid { display: flex; flex-wrap: wrap; gap: .75rem 2.5rem; margin: 0 0 1.75rem; padding: .9rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.meta-grid dt { font-family: var(--head); text-transform: uppercase; letter-spacing: .1em; font-size: .9rem; color: var(--muted); }
+.meta-grid dd { margin: 0; font-size: 1rem; }
+.meta-grid a { text-decoration: none; }
+.sources { margin: 2.5rem 0 0; }
+.sources h2 { font-size: 1.5rem; margin: 0 0 .5rem; }
+.sources ul { margin: 0; padding-left: 1.2rem; font-size: 1rem; }
+
+main.wide .prose { max-width: 44rem; }
+main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .sources { max-width: 44rem; }
+.a-lire { margin-top: 4rem; padding-top: 1.5rem; border-top: 2px solid var(--ink); }
+.a-lire > h2 { margin-top: 0; }
+.tile-grid.related { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+.tile-grid.related .tile-title { font-size: 1.35rem; }
 
 /* ---------- Pied de page ---------- */
 .site-footer { background: var(--foot-bg); color: var(--foot-ink); margin-top: 2rem; }

@@ -2,8 +2,9 @@
 import '../styles/global.css';
 import { SITE_NAME } from '../config';
 import { RUBRIQUES } from '../rubriques';
-interface Props { title?: string; description?: string; narrow?: boolean; }
-const { title, description = '', narrow = false } = Astro.props;
+interface Props { title?: string; description?: string; narrow?: boolean; wide?: boolean; }
+const { title, description = '', narrow = false, wide = false } = Astro.props;
+const mainClass = ['wrap', narrow ? 'narrow' : '', wide ? 'wide' : ''].filter(Boolean).join(' ');
 const fullTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
 const path = Astro.url.pathname;
 ---
@@ -31,7 +32,7 @@ const path = Astro.url.pathname;
       </div>
     </header>
 
-    <main class={narrow ? 'wrap narrow' : 'wrap'}><slot /></main>
+    <main class={mainClass}><slot /></main>
 
     <footer class="site-footer">
       <div class="wrap footer-grid">

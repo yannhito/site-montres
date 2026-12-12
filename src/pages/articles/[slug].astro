@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
+import ArticleTile from '../../components/ArticleTile.astro';
 import { RUBRIQUES } from '../../rubriques';
 
 export async function getStaticPaths() {
@@ -13,35 +14,34 @@ const { Content } = await render(article);
 const d = article.data;
 const rub = RUBRIQUES.find((r) => r.slug === d.rubrique);
 const fmt = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
+
+const aLire = (
+  await getCollection('articles', (a) => !a.data.draft && a.data.rubrique === d.rubrique && a.id !== article.id)
+)
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
+  .slice(0, 3);
 ---
-<Layout title={d.title} description={d.description} narrow>
+<Layout title={d.title} description={d.description} wide>
   <article>
     {rub && <p class="kicker"><a href={`/${rub.slug}/`}>{rub.nom}</a></p>}
     <h1>{d.title}</h1>
-    <p class="meta">Publié le {fmt.format(d.date)}</p>
+    <p class="deck">{d.description}</p>
+
+    <dl class="meta-grid">
+      <div><dt>Date</dt><dd>{fmt.format(d.date)}</dd></div>
+      {d.auteur && <div><dt>Rédigé par</dt><dd>{d.auteur}</dd></div>}
+      <div>
+        <dt>Classé dans</dt>
+        <dd>
+          {rub && <a href={`/${rub.slug}/`}>{rub.nom}</a>}{d.tags.length > 0 && ', '}{d.tags.join(', ')}
+        </dd>
+      </div>
+    </dl>
 
     {d.image && (
       <figure class="hero">
         <img src={d.image} alt={d.imageAlt} />
       </figure>
-    )}
-
-    {d.fiche && (
-      <aside class="fiche" aria-label="Fiche technique">
-        <p class="fiche-marque">{d.fiche.marque}</p>
-        <p class="fiche-modele">{d.fiche.modele}</p>
-        {d.fiche.prix && <p class="fiche-prix">{d.fiche.prix}</p>}
-        {d.fiche.caracteristiques.length > 0 && (
-          <dl>
-            {d.fiche.caracteristiques.map((c) => (
-              <>
-                <dt>{c.label}</dt>
-                <dd>{c.valeur}</dd>
-              </>
-            ))}
-          </dl>
-        )}
-      </aside>
     )}
 
     <div class="prose"><Content /></div>
@@ -70,5 +70,45 @@ const fmt = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
         {d.verdict && <p>{d.verdict}</p>}
       </section>
     )}
+
+    {d.fiche && (
+      <section class="fiche" aria-label="Fiche technique et prix">
+        <h2>Fiche technique et prix</h2>
+        <p class="fiche-marque">{d.fiche.marque}</p>
+        <p class="fiche-modele">{d.fiche.modele}</p>
+        {d.fiche.reference && <p class="fiche-ref">Réf. {d.fiche.reference}</p>}
+        {d.fiche.caracteristiques.length > 0 && (
+          <dl>
+            {d.fiche.caracteristiques.map((c) => (
+              <>
+                <dt>{c.label}</dt>
+                <dd>{c.valeur}</dd>
+              </>
+            ))}
+          </dl>
+        )}
+        {d.fiche.prix && <p class="fiche-prix">Prix : {d.fiche.prix}</p>}
+      </section>
+    )}
+
+    {d.sources.length > 0 && (
+      <section class="sources" aria-label="Sources">
+        <h2>Sources</h2>
+        <ul>
+          {d.sources.map((s) => (
+            <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.nom}</a></li>
+          ))}
+        </ul>
+      </section>
+    )}
   </article>
+
+  {aLire.length > 0 && (
+    <section class="a-lire" aria-label="À lire aussi">
+      <h2>À lire aussi</h2>
+      <div class="tile-grid related">
+        {aLire.map((a) => <ArticleTile article={a} />)}
+      </div>
+    </section>
+  )}
 </Layout>
