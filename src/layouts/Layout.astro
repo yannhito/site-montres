@@ -20,11 +20,11 @@ const fullTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
   <body>
     <header class="site-header">
       <a class="brand" href="/">{SITE_NAME}</a>
-      <nav><a href="/">Articles</a><a href="/mentions-legales/">Mentions légales</a></nav>
+      <nav><a href="/">Articles</a></nav>
     </header>
     <main><slot /></main>
     <footer class="site-footer">
-      <p>© {new Date().getFullYear()} {SITE_NAME}</p>
+      <p>Contact : <a href="mailto:timeandman.contact@gmail.com">timeandman.contact@gmail.com</a> · <a href="/mentions-legales/">Mentions légales</a></p>
     </footer>
   </body>
 </html>
