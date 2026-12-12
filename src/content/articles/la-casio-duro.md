@@ -2,7 +2,7 @@
 ---
 title: "La Casio Duro"
 description: >-
-  La plongeuse Casio MDV106, connue officieusement (Casio ne donne jamais de surnom à ses produits) sous le nom de Casio « Duro Marlin » grâce à la présence du logo Marlin (l'espadon) sur le cadran. Cette plongeuse Casio de 200m dont le design est directement inspiré des célèbres Rolex Submariner et tenant tête à des plongeuses plus haut de gamme comme les Citizen Promaster ou les Orient Mako, est un indispensable à avoir dans sa collection.
+  La plongeuse Casio MDV106, connue officieusement sous le nom de Casio « Duro Marlin » (Casio ne donne jamais de surnom à ses produits) grâce à la présence du logo Marlin (l'espadon) sur le cadran. Cette plongeuse Casio de 200m dont le design est directement inspiré des célèbres Rolex Submariner et tenant tête à des plongeuses plus haut de gamme comme les Citizen Promaster ou les Orient Mako, est un indispensable à avoir dans sa collection.
 date: 2026-12-12
 draft: false
 rubrique: "montres"
