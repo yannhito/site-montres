@@ -29,13 +29,6 @@ const aLire = (
 
     <dl class="meta-grid">
       <div><dt>Date</dt><dd>{fmt.format(d.date)}</dd></div>
-      {d.auteur && <div><dt>Rédigé par</dt><dd>{d.auteur}</dd></div>}
-      <div>
-        <dt>Classé dans</dt>
-        <dd>
-          {rub && <a href={`/${rub.slug}/`}>{rub.nom}</a>}{d.tags.length > 0 && ', '}{d.tags.join(', ')}
-        </dd>
-      </div>
     </dl>
 
     {d.image && (
@@ -60,14 +53,6 @@ const aLire = (
             <ul class="contre">{d.contre.map((c) => <li>{c}</li>)}</ul>
           </div>
         )}
-      </section>
-    )}
-
-    {(d.verdict || d.note !== undefined) && (
-      <section class="verdict" aria-label="Verdict">
-        <h2>Verdict</h2>
-        {d.note !== undefined && <p class="note">{d.note}<span>/10</span></p>}
-        {d.verdict && <p>{d.verdict}</p>}
       </section>
     )}
 
