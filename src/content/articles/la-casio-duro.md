@@ -63,8 +63,6 @@ liens_achat:
     url: "https://www.casio.com/fr/watches/casio/product.MDV-107-1A2V/"
 ---
 
-La plongeuse Casio MDV106, connue officieusement (Casio ne donne jamais de surnom à ses produits) sous le nom de Casio « Duro Marlin » grâce à la présence du logo Marlin (l'espadon) sur le cadran. Cette plongeuse Casio de 200m dont le design est directement inspiré des célèbres Rolex Submariner et tenant tête à des plongeuses plus haut de gamme comme les Citizen Promaster ou les Orient Mako, est un indispensable à avoir dans sa collection.
-
 Il est important de noter qu’ici, je parle uniquement du modèle MDV106 et non du modèle MDV107, sur lequel le logo Marlin a été retiré. Une rumeur circule selon laquelle il y aurait des problèmes liés à l’usage du logo Marlin, mais rien n’est officialisé du côté de Casio.
 
 Il faut savoir que le modèle 106 (avec le logo) continue d’être commercialisé aux États-Unis, tandis qu’en Europe, l’espadon a été retiré du cadran (sur le modèle 107). Je trouve ça dommage, car c’est le charme de la montre qui s’en va.
