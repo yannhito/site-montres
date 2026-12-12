@@ -4,13 +4,16 @@ description: "La Casio MDV106 associe un design de plongée sobre, une étanché
 date: 2026-12-12
 draft: false
 rubrique: "montres"
-# auteur: "Votre nom ou pseudo"
+auteur: "Votre nom ou pseudo"
+
 tags:
   - "Casio"
   - "Plongée"
   - "Économique"
-# image: "/images/casio-duro.jpg"
-# imageAlt: "Casio Duro MDV106 avec cadran noir"
+
+image: "/images/casio-duro.jpg"
+imageAlt: "Casio Duro MDV106 avec cadran noir"
+
 fiche:
   marque: "Casio"
   modele: "Duro MDV106"
@@ -31,16 +34,19 @@ fiche:
       valeur: "Quartz"
     - label: "Réserve de marche"
       valeur: "Sans réserve affichée"
+
 pour:
   - "Véritable plongeuse de 200m à moins de 100€"
   - "Montre iconique, portée par Bill Gates (entre autres)"
+
 contre:
   - "LumiNova assez faible"
   - "Le bracelet pourrait être de meilleure qualité"
+
 note: 8.2
-verdict: "Une montre fonctionnelle et très accessible, idéale pour les activités nautiques comme pour un usage quotidien. Elle conviendra moins à ceux qui recherchent un mouvement mécanique ou des finitions haut de gamme."
+
 liens_achat:
-  - nom: "[Casio - Duro](https://www.casio.com/us/watches/casio/product.MDV-106B-1A1V/)"
+  - nom: "Casio - Duro"
     url: "https://www.casio.com/us/watches/casio/product.MDV-106B-1A1V/"
 ---
 
