@@ -79,7 +79,7 @@ const aLire = (
     {d.liens_achat.length > 0 && (
       <section class="liens-achat" aria-label="Liens d'achat">
         <h2>Où acheter ?</h2>
-        <p class="liens-achat-intro">Retrouve cette montre chez le vendeur ou sur le site officiel :</p>
+        <p class="liens-achat-intro">Retrouve cette montre chez un vendeur tiers ou sur le site officiel :</p>
         <div class="liens-achat-actions">
           {d.liens_achat.map((l) => (
             <a class="bouton-achat" href={l.url} target="_blank" rel="noopener noreferrer">{l.nom}</a>
