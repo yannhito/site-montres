@@ -69,3 +69,31 @@ h3 { font-size: 1.4rem; margin: 1.6rem 0 .4rem; }
 .prose blockquote p { margin: .3rem 0; }
 
 .site-footer { border-top: 1px solid var(--line); padding-top: 1.25rem; padding-bottom: 2.5rem; color: var(--muted); font-size: .95rem; }
+
+/* ---------- Articles : photo, fiche technique, points forts/faibles, verdict ---------- */
+.hero { margin: 0 0 1.5rem; }
+.hero img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+
+.fiche { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); padding: 1.1rem 1.25rem; margin: 0 0 2rem; }
+.fiche p { margin: 0; }
+.fiche-marque { font-family: var(--head); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-size: 1rem; }
+.fiche-modele { font-family: var(--head); font-weight: 700; font-size: 2rem; line-height: 1.1; }
+.fiche-prix { font-family: var(--head); font-size: 1.4rem; color: var(--accent); margin-top: .25rem; }
+.fiche dl { display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1.25rem; margin: 1rem 0 0; padding-top: .8rem; border-top: 1px solid var(--line); font-size: 1rem; }
+.fiche dt { color: var(--muted); }
+.fiche dd { margin: 0; font-weight: 600; }
+
+.pour-contre { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 2.5rem 0 0; }
+.pour-contre h2 { margin-top: 0; }
+.pour-contre ul { list-style: none; margin: 0; padding: 0; }
+.pour-contre li { padding: .45rem 0 .45rem 1.6rem; border-bottom: 1px solid var(--line); position: relative; }
+.pour-contre li::before { position: absolute; left: 0; font-weight: 700; }
+.pour li::before { content: '+'; color: var(--accent); }
+.contre li::before { content: '\2212'; color: var(--muted); }
+@media (max-width: 36rem) { .pour-contre { grid-template-columns: 1fr; } }
+
+.verdict { margin: 2.5rem 0 0; padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--accent); }
+.verdict h2 { margin-top: 0; }
+.verdict p { margin: .4rem 0 0; }
+.verdict .note { font-family: var(--head); font-weight: 700; font-size: 3rem; line-height: 1; color: var(--accent); margin: 0 0 .5rem; }
+.verdict .note span { font-size: 1.4rem; color: var(--muted); }

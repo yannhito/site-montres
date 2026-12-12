@@ -8,6 +8,23 @@ const articles = defineCollection({
     description: z.string(),
     date: z.coerce.date(),
     draft: z.boolean().default(false),
+    // Photo principale (fichier placé dans le dossier public/images/)
+    image: z.string().optional(),
+    imageAlt: z.string().default(''),
+    // Fiche technique de la montre
+    fiche: z
+      .object({
+        marque: z.string(),
+        modele: z.string(),
+        prix: z.string().optional(),
+        caracteristiques: z.array(z.object({ label: z.string(), valeur: z.string() })).default([]),
+      })
+      .optional(),
+    // Points forts / points faibles, note et verdict
+    pour: z.array(z.string()).default([]),
+    contre: z.array(z.string()).default([]),
+    note: z.number().min(0).max(10).optional(),
+    verdict: z.string().optional(),
   }),
 });
 

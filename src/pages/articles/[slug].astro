@@ -9,12 +9,63 @@ export async function getStaticPaths() {
 
 const { article } = Astro.props;
 const { Content } = await render(article);
+const d = article.data;
 const fmt = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
 ---
-<Layout title={article.data.title} description={article.data.description}>
+<Layout title={d.title} description={d.description}>
   <article>
-    <h1>{article.data.title}</h1>
-    <p class="meta">Publié le {fmt.format(article.data.date)}</p>
+    <h1>{d.title}</h1>
+    <p class="meta">Publié le {fmt.format(d.date)}</p>
+
+    {d.image && (
+      <figure class="hero">
+        <img src={d.image} alt={d.imageAlt} />
+      </figure>
+    )}
+
+    {d.fiche && (
+      <aside class="fiche" aria-label="Fiche technique">
+        <p class="fiche-marque">{d.fiche.marque}</p>
+        <p class="fiche-modele">{d.fiche.modele}</p>
+        {d.fiche.prix && <p class="fiche-prix">{d.fiche.prix}</p>}
+        {d.fiche.caracteristiques.length > 0 && (
+          <dl>
+            {d.fiche.caracteristiques.map((c) => (
+              <>
+                <dt>{c.label}</dt>
+                <dd>{c.valeur}</dd>
+              </>
+            ))}
+          </dl>
+        )}
+      </aside>
+    )}
+
     <div class="prose"><Content /></div>
+
+    {(d.pour.length > 0 || d.contre.length > 0) && (
+      <section class="pour-contre" aria-label="Points forts et points faibles">
+        {d.pour.length > 0 && (
+          <div>
+            <h2>Points forts</h2>
+            <ul class="pour">{d.pour.map((p) => <li>{p}</li>)}</ul>
+          </div>
+        )}
+        {d.contre.length > 0 && (
+          <div>
+            <h2>Points faibles</h2>
+            <ul class="contre">{d.contre.map((c) => <li>{c}</li>)}</ul>
+          </div>
+        )}
+      </section>
+    )}
+
+    {(d.verdict || d.note !== undefined) && (
+      <section class="verdict" aria-label="Verdict">
+        <h2>Verdict</h2>
+        {d.note !== undefined && <p class="note">{d.note}<span>/10</span></p>}
+        {d.verdict && <p>{d.verdict}</p>}
+      </section>
+    )}
   </article>
 </Layout>
