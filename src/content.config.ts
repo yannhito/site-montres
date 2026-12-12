@@ -1,5 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { RUBRIQUE_SLUGS } from './rubriques';
 
 const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
@@ -8,6 +9,8 @@ const articles = defineCollection({
     description: z.string(),
     date: z.coerce.date(),
     draft: z.boolean().default(false),
+    // Rubrique : montres, economie ou lifestyle (voir src/rubriques.ts)
+    rubrique: z.enum(RUBRIQUE_SLUGS).default('montres'),
     // Photo principale (fichier placé dans le dossier public/images/)
     image: z.string().optional(),
     imageAlt: z.string().default(''),

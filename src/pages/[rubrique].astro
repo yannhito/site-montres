@@ -1,0 +1,25 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import ArticleTile from '../components/ArticleTile.astro';
+import { RUBRIQUES } from '../rubriques';
+
+export function getStaticPaths() {
+  return RUBRIQUES.map((rubrique) => ({ params: { rubrique: rubrique.slug }, props: { rubrique } }));
+}
+
+const { rubrique } = Astro.props;
+const articles = (await getCollection('articles', (a) => !a.data.draft && a.data.rubrique === rubrique.slug))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+<Layout title={rubrique.nom} description={rubrique.description}>
+  <h1>{rubrique.nom}</h1>
+  <p class="lead">{rubrique.description}</p>
+  {articles.length === 0 ? (
+    <p class="meta">Aucun article dans cette rubrique pour l’instant.</p>
+  ) : (
+    <div class="tile-grid">
+      {articles.map((a) => <ArticleTile article={a} />)}
+    </div>
+  )}
+</Layout>

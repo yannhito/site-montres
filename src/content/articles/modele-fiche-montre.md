@@ -3,6 +3,7 @@ title: "Modèle de fiche montre (à remplacer)"
 description: "Article type avec fiche technique, tableau comparatif, points forts, points faibles et verdict. Copiez ce fichier pour écrire un vrai article."
 date: 2026-12-12
 draft: false
+rubrique: "montres"
 fiche:
   marque: "Marque"
   modele: "Modèle"

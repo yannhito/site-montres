@@ -1,9 +1,11 @@
 ---
 import '../styles/global.css';
 import { SITE_NAME } from '../config';
-interface Props { title?: string; description?: string; }
-const { title, description = '' } = Astro.props;
+import { RUBRIQUES } from '../rubriques';
+interface Props { title?: string; description?: string; narrow?: boolean; }
+const { title, description = '', narrow = false } = Astro.props;
 const fullTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
+const path = Astro.url.pathname;
 ---
 <!doctype html>
 <html lang="fr">
@@ -19,12 +21,42 @@ const fullTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="/">{SITE_NAME}</a>
-      <nav><a href="/">Montres</a><a href="/mentions-legales/">Mentions légales</a></nav>
+      <div class="header-inner">
+        <a class="brand" href="/">{SITE_NAME}</a>
+        <nav aria-label="Rubriques">
+          {RUBRIQUES.map((r) => (
+            <a href={`/${r.slug}/`} aria-current={path.startsWith(`/${r.slug}/`) ? 'page' : undefined}>{r.nom}</a>
+          ))}
+        </nav>
+      </div>
     </header>
-    <main><slot /></main>
+
+    <main class={narrow ? 'wrap narrow' : 'wrap'}><slot /></main>
+
     <footer class="site-footer">
-      <p>Contact : <a href="mailto:timeandman.contact@gmail.com">timeandman.contact@gmail.com</a>
+      <div class="wrap footer-grid">
+        <div>
+          <p class="footer-brand">{SITE_NAME}</p>
+        </div>
+        <div>
+          <h2>Rubriques</h2>
+          <ul>
+            {RUBRIQUES.map((r) => <li><a href={`/${r.slug}/`}>{r.nom}</a></li>)}
+          </ul>
+        </div>
+        <div>
+          <h2>Informations</h2>
+          <ul>
+            <li><a href="/mentions-legales/">Mentions légales</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:timeandman.contact@gmail.com">timeandman.contact@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
     </footer>
   </body>
 </html>

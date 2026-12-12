@@ -1,21 +1,15 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
+import ArticleTile from '../components/ArticleTile.astro';
 import { SITE_NAME, SITE_TAGLINE } from '../config';
 
 const articles = (await getCollection('articles', (a) => !a.data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-const fmt = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
 ---
 <Layout description={SITE_TAGLINE}>
   <h1 class="sr-only">{SITE_NAME}</h1>
-  <ul class="article-list">
-    {articles.map((a) => (
-      <li>
-        <time datetime={a.data.date.toISOString()}>{fmt.format(a.data.date)}</time>
-        <a href={`/articles/${a.id}/`}>{a.data.title}</a>
-        <p>{a.data.description}</p>
-      </li>
-    ))}
-  </ul>
+  <div class="tile-grid">
+    {articles.map((a) => <ArticleTile article={a} />)}
+  </div>
 </Layout>

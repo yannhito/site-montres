@@ -1,0 +1,20 @@
+---
+import { RUBRIQUES } from '../rubriques';
+const { article } = Astro.props;
+const d = article.data;
+const rub = RUBRIQUES.find((r) => r.slug === d.rubrique);
+const fmt = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
+---
+<article class="tile">
+  <a class="tile-link" href={`/articles/${article.id}/`}>
+    {d.image ? (
+      <img class="tile-img" src={d.image} alt={d.imageAlt} loading="lazy" />
+    ) : (
+      <div class="tile-img tile-placeholder" aria-hidden="true"><span>{rub?.nom}</span></div>
+    )}
+    <p class="tile-label">{rub?.nom}</p>
+    <h2 class="tile-title">{d.title}</h2>
+    <p class="tile-desc">{d.description}</p>
+    <time class="tile-date" datetime={d.date.toISOString()}>{fmt.format(d.date)}</time>
+  </a>
+</article>
