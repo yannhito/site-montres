@@ -16,9 +16,9 @@ image: "/images/casio-duro.jpg"
 imageAlt: "Casio Duro MDV106 avec cadran noir"
 
 fiche:
-  marque: "Casio"
-  modele: "MDV106B-1A1V"
-  reference: "MDV106B-1A1V"
+  marque: "CASIO"
+  modele: "MDV106"
+  reference: "MDV106B-1A1V (Casio Duro Batman)"
   prix: "$89.95"
   caracteristiques:
     - label: "Dimensions du boîtier (L × l × H)"
