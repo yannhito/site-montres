@@ -49,6 +49,8 @@ note: 8.2
 liens_achat:
   - nom: "Site officiel Casio : États-Unis"
     url: "https://www.casio.com/us/watches/casio/product.MDV-106B-1A1V/"
+  - nom: "Amazon : France"
+    url: "https://www.amazon.fr/dp/B09GKXYPXR?ref_=ppx_hzod_title_dt_b_fed_asin_title_0_0&th=1"
 ---
 
 La Casio Duro MDV106 est devenue une référence parmi les montres de plongée abordables. Son succès vient d'un mélange peu fréquent : une construction sérieuse, une forte lisibilité et un prix nettement inférieur à celui des montres inspirées du même univers.
