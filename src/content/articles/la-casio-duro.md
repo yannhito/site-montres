@@ -1,3 +1,4 @@
+
 ---
 title: "La Casio Duro"
 description: "La Casio MDV106 associe un design de plongée sobre, une étanchéité à 200 mètres et un prix très accessible."
