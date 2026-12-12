@@ -33,7 +33,7 @@ fiche:
       valeur: "Sans réserve affichée"
 pour:
   - "Rapport qualité-prix exceptionnel"
-  - "Écoulement fiable et étanche à 200 mètres"
+  - "Fonctionnement fiable à quartz"
   - "Style de plongeuse simple et polyvalent"
 contre:
   - "Verre minéral moins résistant qu'un saphir"
