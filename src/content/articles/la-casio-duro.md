@@ -55,11 +55,11 @@ contre:
 note: 8.2
 
 liens_achat:
-  - nom: "Site officiel Casio : États-Unis"
+  - nom: "MDV106 : site Casio États-Unis"
     url: "https://www.casio.com/us/watches/casio/product.MDV-106B-1A1V/"
-  - nom: "Amazon : France"
+  - nom: "MDV106 : Amazon France"
     url: "https://www.amazon.fr/dp/B09GKXYPXR?ref_=ppx_hzod_title_dt_b_fed_asin_title_0_0&th=1"
-  - nom: "Modèle MDV107"
+  - nom: "MDV107 : site Casio Europe"
     url: "https://www.casio.com/fr/watches/casio/product.MDV-107-1A2V/"
 ---
 
