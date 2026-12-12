@@ -31,17 +31,6 @@ verdict: "Résumez en deux phrases pour qui cette montre est faite, et pour qui 
 
 Ceci est un modèle. Pour écrire un vrai article : copiez ce fichier dans `src/content/articles/`, changez son nom (il devient l'adresse de la page), puis remplacez l'en-tête entre les deux lignes `---` et le texte ci-dessous.
 
-## Premières impressions
-
-Décrivez ce que vous avez vu et ressenti en la sortant de la boîte : finition, poids, lisibilité du cadran.
-
 ## Au poignet au quotidien
 
 Racontez l'usage réel : confort, précision, ce qui plaît et ce qui agace après quelques semaines.
-
-## Comparatif
-
-| Modèle | Prix | Boîtier | Résistance à l'eau |
-|---|---|---|---|
-| À compléter | À compléter | À compléter | À compléter |
-| À compléter | À compléter | À compléter | À compléter |
