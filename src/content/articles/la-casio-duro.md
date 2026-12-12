@@ -39,8 +39,8 @@ contre:
   - "Le bracelet pourrait être de meilleure qualité"
 note: 8.2
 verdict: "Une montre fonctionnelle et très accessible, idéale pour les activités nautiques comme pour un usage quotidien. Elle conviendra moins à ceux qui recherchent un mouvement mécanique ou des finitions haut de gamme."
-sources:
-  - nom: "Casio - Duro"
+lien pour se la procurer:
+  - nom: "[Casio - Duro](https://www.casio.com/us/watches/casio/product.MDV-106B-1A1V/)"
     url: "https://www.casio.com/us/watches/casio/product.MDV-106B-1A1V/"
 ---
 
