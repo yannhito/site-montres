@@ -59,7 +59,7 @@ const aLire = (
     {d.fiche && (
       <section class="fiche" aria-label="Fiche technique et prix">
         <h2>Fiche technique et prix</h2>
-        <p class="fiche-identite"><span>{d.fiche.marque}</span> <strong>{d.fiche.modele}</strong></p>
+        <p class="fiche-identite"><strong>{d.fiche.marque} {d.fiche.modele}</strong></p>
         {d.fiche.reference && <p class="fiche-ref">Réf. {d.fiche.reference}</p>}
         {d.fiche.caracteristiques.length > 0 && (
           <dl>
