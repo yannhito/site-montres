@@ -24,7 +24,7 @@ const fullTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
     </header>
     <main><slot /></main>
     <footer class="site-footer">
-      <p>Certains liens de ce site sont des liens d’affiliation : si vous achetez via ces liens, je touche une petite commission, sans surcoût pour vous.</p>
+      <p>© {new Date().getFullYear()} {SITE_NAME}</p>
     </footer>
   </body>
 </html>
