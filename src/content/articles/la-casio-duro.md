@@ -47,7 +47,7 @@ contre:
 note: 8.2
 
 liens_achat:
-  - nom: "Casio - Duro"
+  - nom: "Site officiel Casio : États-Unis"
     url: "https://www.casio.com/us/watches/casio/product.MDV-106B-1A1V/"
 ---
 
