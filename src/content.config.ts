@@ -19,6 +19,8 @@ const articles = defineCollection({
     tags: z.array(z.string()).default([]),
     // Sources citées en fin d'article
     sources: z.array(z.object({ nom: z.string(), url: z.string() })).default([]),
+    // Liens vers les boutiques ou pages officielles
+    liens_achat: z.array(z.object({ nom: z.string(), url: z.string().url() })).default([]),
     // Fiche technique de la montre
     fiche: z
       .object({
