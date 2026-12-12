@@ -19,18 +19,14 @@ fiche:
       valeur: "À compléter"
     - label: "Bracelet"
       valeur: "À compléter"
-pour:
-  - "Premier point fort"
-  - "Deuxième point fort"
-contre:
-  - "Premier point faible"
-  - "Deuxième point faible"
-note: 7.5
-verdict: "Résumez en deux phrases pour qui cette montre est faite, et pour qui elle ne l'est pas."
+Points forts :
+  - Plongeuse 200m à moins de 100€
+  - Modèle iconique porté par Bill Gates.
+Points faibles :
+  - LumiNova assez faible
+  - Le bracelet pourrait être mieux
 ---
-
-Ceci est un modèle. Pour écrire un vrai article : copiez ce fichier dans `src/content/articles/`, changez son nom (il devient l'adresse de la page), puis remplacez l'en-tête entre les deux lignes `---` et le texte ci-dessous.
 
 ## Au poignet au quotidien
 
-Racontez l'usage réel : confort, précision, ce qui plaît et ce qui agace après quelques semaines.
+J'apprécie fortement la prestance de cette montre, qui convient même aux petits poignets grâce à l'entre-corne. Cependant, en raison de l'épaisseur du boîtier, elle peut gêner lorsque vous portez des chemises. Dans ce cas, n'hésitez pas à mettre la montre par-dessus la chemise (au même titre que les plongeurs lorsqu'ils mettent leur montre par-dessus leur combinaison).
