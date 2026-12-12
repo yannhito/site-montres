@@ -32,13 +32,11 @@ fiche:
     - label: "Réserve de marche"
       valeur: "Sans réserve affichée"
 pour:
-  - "Rapport qualité-prix exceptionnel"
-  - "Fonctionnement fiable à quartz"
-  - "Style de plongeuse simple et polyvalent"
+  - "Véritable plongeuse de 200m à moins de 100€"
+  - "Montre iconique, portée par Bill Gates (entre autres)"
 contre:
-  - "Verre minéral moins résistant qu'un saphir"
-  - "Bracelet en résine peu valorisant"
-  - "Gros ressenti au poignet malgré une épaisseur modérée"
+  - "LumiNova assez faible"
+  - "Le bracelet pourrait être de meilleure qualité"
 note: 8.2
 verdict: "Une montre fonctionnelle et très accessible, idéale pour les activités nautiques comme pour un usage quotidien. Elle conviendra moins à ceux qui recherchent un mouvement mécanique ou des finitions haut de gamme."
 sources:
