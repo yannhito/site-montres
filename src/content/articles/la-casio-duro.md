@@ -1,7 +1,8 @@
 
 ---
 title: "La Casio Duro"
-description: "La Casio MDV106 associe un design de plongée sobre, une étanchéité à 200 mètres et un prix très accessible."
+description: >-
+  La plongeuse Casio MDV106, connue officieusement (Casio ne donne jamais de surnom à ses produits) sous le nom de Casio « Duro Marlin » grâce à la présence du logo Marlin (l'espadon) sur le cadran. Cette plongeuse Casio de 200m dont le design est directement inspiré des célèbres Rolex Submariner et tenant tête à des plongeuses plus haut de gamme comme les Citizen Promaster ou les Orient Mako, est un indispensable à avoir dans sa collection.
 date: 2026-12-12
 draft: false
 rubrique: "montres"
@@ -58,12 +59,24 @@ liens_achat:
     url: "https://www.casio.com/us/watches/casio/product.MDV-106B-1A1V/"
   - nom: "Amazon : France"
     url: "https://www.amazon.fr/dp/B09GKXYPXR?ref_=ppx_hzod_title_dt_b_fed_asin_title_0_0&th=1"
+  - nom: "Modèle MDV107"
+    url: "https://www.casio.com/fr/watches/casio/product.MDV-107-1A2V/"
 ---
 
-La Casio Duro MDV106 est devenue une référence parmi les montres de plongée abordables. Son succès vient d'un mélange peu fréquent : une construction sérieuse, une forte lisibilité et un prix nettement inférieur à celui des montres inspirées du même univers.
+La plongeuse Casio MDV106, connue officieusement (Casio ne donne jamais de surnom à ses produits) sous le nom de Casio « Duro Marlin » grâce à la présence du logo Marlin (l'espadon) sur le cadran. Cette plongeuse Casio de 200m dont le design est directement inspiré des célèbres Rolex Submariner et tenant tête à des plongeuses plus haut de gamme comme les Citizen Promaster ou les Orient Mako, est un indispensable à avoir dans sa collection.
 
-## Premières impressions
+Il est important de noter qu’ici, je parle uniquement du modèle MDV106 et non du modèle MDV107, sur lequel le logo Marlin a été retiré. Une rumeur circule selon laquelle il y aurait des problèmes liés à l’usage du logo Marlin, mais rien n’est officialisé du côté de Casio.
 
-Dès la mise au poignet, la MDV106 s'affiche comme une montre robuste et assumée. Ses lignes font directement penser aux modèles de plongée classiques : lunette cannelée tournante, aiguilles très contrastées, date à trois heures et marquages lumineux. L'ensemble reste sobre malgré un boîtier plutôt imposant.
+Il faut savoir que le modèle 106 (avec le logo) continue d’être commercialisé aux États-Unis, tandis qu’en Europe, l’espadon a été retiré du cadran (sur le modèle 107). Je trouve ça dommage, car c’est le charme de la montre qui s’en va.
 
-Ce modèle repose sur un mouvement quartz, donc sans remontage ni réglage quotidien. Cette simplicité explique une grande partie de son attrait : il suffit de régler l'heure, puis de laisser la montre travailler.
+## Verdict et pourquoi c’est bien
+
+Comme à leur habitude, les marques japonaises, et plus particulièrement Casio, nous délivrent un produit extrêmement bien soigné avec un rapport qualité-prix imbattable à ce niveau de finition ainsi qu’au vu des caractéristiques proposées. Nous sommes face à une véritable plongeuse de 200m qui saura vous accompagner au quotidien ainsi que lors de vos (quelques) escapades sous-marines.
+
+Toutefois, veuillez garder en tête les dimensions de cette Casio, car le cadran, du haut de ses 46mm, pourra poser problème dans certaines tenues. Comme sur la photo, avec une chemise, vous serez obligés de rabattre le bout de la manche. Plus d’une fois, lorsque je portais un gilet, j’ai dû mettre la montre par-dessus le gilet comme le font les plongeurs en mettant leur montre par-dessus leur combinaison de plongée.
+
+Concernant l'acquisition, j’ai pu obtenir la mienne via Amazon à moins de 100€ (avec les frais de livraison et de douane inclus), mais certains coloris dépassent largement les 100€ sur Amazon. Dans ce cas, il sera plus rentable de passer commande sur le site officiel de Casio aux États-Unis et de payer la livraison et la douane après.
+
+Encore un autre point : si jamais le logo Marlin vous importe peu et que vous souhaitez ne pas vous prendre la tête avec l’acquisition d’un modèle MDV106, libre à vous de vous procurer le modèle MDV107 directement sur le site www.casio.com (= Europe). Mais attention à l’étanchéité, j’avais vu le modèle (MDV-10C-1A2V) qui a un bracelet NATO (sympa !) mais qui est étanche jusqu’à 50m (nul !). Ne passez pas votre montre sous l’eau avec 50m d’étanchéité, je déconseille ce modèle, ce n’est plus une plongeuse.
+
+Enfin, je préfère plonger avec une Casio à 100€ qu’une Rolex à 10’000€, question de goût, pas de prix évidemment (Bill Gates approuve !).
