@@ -2,7 +2,7 @@
 ---
 title: "La Casio Duro"
 description: >-
-  Un des hommes les plus riches du monde porte cette Casio à moins de 100 $, et toi, tu rechignes à vouloir absolument une Rolex ? Tu as tort et je vais t’expliquer pourquoi.
+  Un des hommes les plus riches du monde porte cette Casio à moins de $100, et toi, tu rechignes à vouloir absolument une Rolex ? Tu as tort et je vais t’expliquer pourquoi.
 date: 2026-12-12
 draft: false
 rubrique: "montres"
@@ -85,4 +85,4 @@ Concernant l'acquisition, j’ai pu obtenir la mienne via Amazon à moins de 100
 
 Encore un autre point : si jamais le logo Marlin vous importe peu et que vous souhaitez ne pas vous prendre la tête avec l’acquisition d’un modèle MDV106, libre à vous de vous procurer le modèle MDV107 directement sur le site www.casio.com (= Europe). Mais attention à l’étanchéité, j’ai vu certains nouveaux modèles comme la MDV-10C-1A2V qui est une version plus petite avec un bracelet NATO (sympa !) mais qui est étanche jusqu’à 50m (nul !). Ne passez pas votre montre sous l’eau avec 50m d’étanchéité, je déconseille ce modèle, ce n’est plus une plongeuse.
 
-Enfin, je préfère plonger avec une Casio à 100€ qu’une Rolex à 10’000€, question de goût, pas de prix évidemment (Bill Gates approuve !).
+Entre nous, je préfère plonger avec une Casio à 100€ qu’une Rolex à 10’000€, question de goût, pas de prix évidemment (Bill Gates approuve !).
