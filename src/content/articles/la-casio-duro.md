@@ -73,11 +73,11 @@ Il faut savoir que le modèle 106 (avec le logo) continue d’être commercialis
 
 ## Verdict et pourquoi c’est bien
 
-Comme à leur habitude, les marques japonaises, et plus particulièrement Casio, nous délivrent un produit extrêmement bien soigné avec un rapport qualité-prix imbattable à ce niveau de finition ainsi qu’au vu des caractéristiques proposées. Nous sommes face à une véritable plongeuse de 200m qui saura vous accompagner au quotidien ainsi que lors de vos (quelques) escapades sous-marines.
+Comme à leur habitude, les marques japonaises, et plus particulièrement Casio, nous délivrent un produit extrêmement bien soigné avec un rapport qualité-prix imbattable à ce niveau de finition ainsi qu’au vu des caractéristiques proposées. Nous sommes face à une véritable plongeuse de 200m qui saura vous accompagner au quotidien ainsi que durant vos (quelques) escapades sous-marines.
 
 La plongeuse reprend des coloris qui ont fait le succès de la Rolex Submariner : coloris « Batman » (lunette noire et bleue), « Pepsi » (lunette rouge et bleue) ou encore « Hulk » (lunette entièrement verte). La lunette se doit d’être unidirectionnelle pour mesurer le temps passé sous l’eau.
 
-Toutefois, veuillez garder en tête les dimensions de cette Casio, car le cadran, du haut de ses 12mm, pourra poser problème dans certaines tenues. Comme sur la photo, avec une chemise, vous serez obligés de rabattre le bout de la manche. Plus d’une fois, lorsque je portais un gilet, j’ai dû mettre la montre par-dessus le gilet comme le font les plongeurs en mettant leur montre par-dessus leur combinaison de plongée.
+Veuillez garder en tête les dimensions de cette Casio, car le boîtier, du haut de ses 12mm, pourra poser problème dans certaines tenues. Comme sur la photo, avec une chemise, vous serez obligés de rabattre le bout de la manche. Plus d’une fois, lorsque je portais un gilet, j’ai dû mettre la montre par-dessus le gilet comme le font les plongeurs en mettant leur montre par-dessus leur combinaison de plongée.
 
 ![Bill Gates portant une Casio Duro](/images/bill-gates.png)
 
