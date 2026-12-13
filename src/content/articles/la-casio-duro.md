@@ -26,6 +26,8 @@ fiche:
       valeur: "49.5 × 46.3 × 12.1 mm"
     - label: "Poids"
       valeur: "92 g"
+    - label: "Entrecorne"
+      valeur: "22 mm"
     - label: "Matériaux du boîtier et de la lunette"
       valeur: "Boîtier en acier inoxydable / lunette unidirectionnelle en aluminium"
     - label: "Bracelet"
@@ -71,7 +73,11 @@ Il faut savoir que le modèle 106 (avec le logo) continue d’être commercialis
 
 Comme à leur habitude, les marques japonaises, et plus particulièrement Casio, nous délivrent un produit extrêmement bien soigné avec un rapport qualité-prix imbattable à ce niveau de finition ainsi qu’au vu des caractéristiques proposées. Nous sommes face à une véritable plongeuse de 200m qui saura vous accompagner au quotidien ainsi que lors de vos (quelques) escapades sous-marines.
 
-Toutefois, veuillez garder en tête les dimensions de cette Casio, car le cadran, du haut de ses 46mm, pourra poser problème dans certaines tenues. Comme sur la photo, avec une chemise, vous serez obligés de rabattre le bout de la manche. Plus d’une fois, lorsque je portais un gilet, j’ai dû mettre la montre par-dessus le gilet comme le font les plongeurs en mettant leur montre par-dessus leur combinaison de plongée.
+La plongeuse reprend des coloris qui ont fait le succès de la Rolex Submariner : coloris « Batman » (lunette noire et bleue), « Pepsi » (lunette rouge et bleue) ou encore « Hulk » (lunette entièrement verte). Celle-ci se doit d'être unidirectionnelle pour mesurer le temps passé sous l’eau.
+
+Toutefois, veuillez garder en tête les dimensions de cette Casio, car le cadran, du haut de ses 12mm, pourra poser problème dans certaines tenues. Comme sur la photo, avec une chemise, vous serez obligés de rabattre le bout de la manche. Plus d’une fois, lorsque je portais un gilet, j’ai dû mettre la montre par-dessus le gilet comme le font les plongeurs en mettant leur montre par-dessus leur combinaison de plongée.
+
+![Bill Gates portant une Casio Duro](/images/bill-gates.png)
 
 Concernant l'acquisition, j’ai pu obtenir la mienne via Amazon à moins de 100€ (avec les frais de livraison et de douane inclus), mais certains coloris dépassent largement les 100€ sur Amazon. Dans ce cas, il sera plus rentable de passer commande sur le site officiel de Casio aux États-Unis et de payer la livraison et la douane après.
 
