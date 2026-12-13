@@ -121,7 +121,7 @@ h3 { font-size: 1.4rem; margin: 1.6rem 0 .4rem; }
 .liens-achat h2 { margin: 0 0 .4rem; font-size: 1.5rem; }
 .liens-achat-intro { margin: 0 0 1rem; color: var(--muted); font-size: 1rem; }
 .liens-achat-actions { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; }
-.bouton-achat { display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1.1rem; background: var(--accent); color: #fff; font-family: var(--head); font-size: 1.1rem; font-weight: 700; text-decoration: none; border: 1px solid var(--accent); transition: opacity .15s ease; }
+.bouton-achat { display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1.1rem; background: #102a43; color: #fff; font-family: var(--head); font-size: 1.1rem; font-weight: 700; text-decoration: none; border: 1px solid #102a43; transition: opacity .15s ease; }
 .bouton-achat:hover { opacity: .85; }
 .bouton-achat:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 
