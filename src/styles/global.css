@@ -151,26 +151,34 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
 .site-footer { background: var(--foot-bg); color: var(--foot-ink); margin-top: 2rem; }
 .footer-grid {
   display: grid;
-  grid-template-columns: minmax(130px, .85fr) minmax(120px, .75fr) minmax(190px, 1.25fr) minmax(300px, 2fr);
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
   align-items: start;
-  gap: 1.75rem;
+  gap: clamp(2rem, 5vw, 5rem);
   padding-top: 2.5rem;
   padding-bottom: 2.5rem;
   font-size: 1rem;
 }
-.footer-grid h2 {
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+.footer-column h2,
+.footer-newsletter > h2 {
   font-family: var(--head);
   font-size: 1.05rem;
   letter-spacing: .1em;
   text-transform: uppercase;
-  margin: 0 0 .85rem;
+  line-height: 1.1;
+  margin: 0 0 .55rem;
 }
-.footer-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.footer-column ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .25rem; }
 .site-footer a { color: var(--foot-ink); text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
 .site-footer a:focus-visible { outline-color: var(--foot-ink); }
 
-/* La newsletter partage la même ligne et le même alignement que les trois colonnes. */
+/* Deux colonnes équilibrées : liens regroupés à gauche, newsletter à droite. */
 .footer-newsletter {
   min-width: 0;
   margin: 0;
@@ -180,18 +188,10 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
   align-items: stretch;
   gap: .75rem;
 }
-.footer-newsletter > h2 {
-  margin: 0 0 .85rem;
-  font-family: var(--head);
-  font-size: 1.05rem;
-  letter-spacing: .1em;
-  line-height: 1.1;
-  text-transform: uppercase;
-  text-align: left;
-}
+.footer-newsletter > h2 { margin: 0; }
 .footer-newsletter-form {
   width: 100%;
-  max-width: 460px;
+  max-width: 520px;
   overflow: hidden;
   border-radius: 6px;
   background: #fff;
@@ -203,16 +203,20 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
   border: 0;
   background: #fff;
 }
-@media (max-width: 58rem) {
+@media (max-width: 48rem) {
   .footer-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.75rem 1.25rem;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .footer-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 1rem;
   }
   .footer-newsletter {
-    grid-column: 1 / -1;
-    max-width: 460px;
+    max-width: 520px;
     width: 100%;
-    margin: .25rem auto 0;
+    margin: 0 auto;
     padding-top: 1.5rem;
     border-top: 1px solid rgba(232, 236, 238, .2);
   }
@@ -220,9 +224,9 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
   .footer-newsletter-form { margin: 0 auto; }
 }
 @media (max-width: 36rem) {
-  .footer-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem 1rem; }
+  .footer-grid { gap: 1.5rem; }
+  .footer-links { grid-template-columns: 1fr 1fr; }
   .footer-column:first-child { grid-column: 1 / -1; }
-  .footer-newsletter { grid-column: 1 / -1; padding-top: 1.35rem; }
   .footer-newsletter iframe { height: 305px; }
 }
 .sr-only {
