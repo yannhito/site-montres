@@ -169,41 +169,32 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
 .site-footer a:hover { text-decoration: underline; }
 .site-footer a:focus-visible { outline-color: var(--foot-ink); }
 
-/* La newsletter dispose de sa propre ligne : elle ne comprime plus les liens du footer. */
+/* Newsletter centrée dans une largeur maîtrisée, sans grands espaces latéraux. */
 .footer-newsletter {
+  width: min(100%, 680px);
+  margin: 0 auto;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(280px, 540px);
-  align-items: center;
-  gap: 2rem;
-  padding: 1.75rem 0;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  gap: .75rem;
+  padding: 1.5rem 0 1.75rem;
   border-top: 1px solid rgba(232, 236, 238, .2);
 }
-.footer-newsletter-copy { max-width: 36rem; }
-.footer-newsletter-eyebrow {
-  margin: 0 0 .35rem;
-  color: #aab8c0;
-  font-family: var(--head);
-  font-size: .9rem;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  text-align: left;
+.footer-newsletter-copy {
+  width: 100%;
+  text-align: center;
 }
 .footer-newsletter-copy h2 {
-  margin: 0 0 .45rem;
+  margin: 0;
   font-family: var(--head);
   font-size: clamp(1.45rem, 2.5vw, 2rem);
   line-height: 1.1;
-}
-.footer-newsletter-copy > p:last-child {
-  margin: 0;
-  color: #c3cdd2;
-  font-size: .98rem;
-  text-align: left;
+  text-align: center;
 }
 .footer-newsletter-form {
   width: 100%;
-  max-width: 540px;
-  justify-self: end;
+  max-width: 460px;
+  justify-self: center;
   overflow: hidden;
   border-radius: 6px;
   background: #fff;
@@ -215,25 +206,10 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
   border: 0;
   background: #fff;
 }
-.footer-bottom {
-  padding: 1rem 0 1.25rem;
-  border-top: 1px solid rgba(232, 236, 238, .2);
-  color: #aab4ba;
-  font-family: var(--head);
-  font-size: .9rem;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-.footer-bottom span { display: block; }
-
-@media (max-width: 48rem) {
-  .footer-newsletter { grid-template-columns: 1fr; gap: 1.1rem; }
-  .footer-newsletter-form { justify-self: start; max-width: 540px; }
-}
 @media (max-width: 36rem) {
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem 1rem; }
-  .footer-column:first-child { grid-column: 1 / -1; }
-  .footer-newsletter { padding: 1.5rem 0; }
+  .footer-newsletter { padding: 1.35rem 0 1.5rem; }
+  .footer-newsletter-form { max-width: 460px; }
   .footer-newsletter iframe { height: 305px; }
 }
 .sr-only {
