@@ -119,8 +119,12 @@ h3 { font-size: 1.4rem; margin: 1.6rem 0 .4rem; }
 /* ---------- Liens d'achat ---------- */
 .liens-achat { max-width: 44rem; margin: 2rem 0 0; padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); }
 .liens-achat h2 { margin: 0 0 .4rem; font-size: 1.5rem; }
-.liens-achat-intro { margin: -.5rem 0 1rem; color: var(--muted); font-size: .9rem; line-height: 1.45; }
-.liens-achat-disclaimer { margin: 0 0 1rem; color: var(--muted); font-size: 1rem; }
+.liens-achat-intro { margin: -.5rem 0 1rem; padding: .65rem .8rem; color: #fff; background: #102a43; font-size: 1rem; line-height: 1.45; }
+.liens-achat-disclaimer { margin: 0 0 1rem; color: var(--muted); font-size: 1rem; font-style: italic; line-height: 1.5; }
+
+/* Justification du texte courant sur l'ensemble du site */
+p { text-align: justify; }
+.prose li { text-align: justify; }
 .liens-achat-actions { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; }
 .bouton-achat { display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1.1rem; background: #102a43; color: #fff; font-family: var(--head); font-size: 1.1rem; font-weight: 700; text-decoration: none; border: 1px solid #102a43; transition: opacity .15s ease; }
 .bouton-achat:hover { opacity: .85; }
