@@ -35,41 +35,44 @@ const path = Astro.url.pathname;
     <main class={mainClass}><slot /></main>
 
     <footer class="site-footer">
-      <div class="wrap footer-grid">
-        <div>
-          <p class="footer-brand">{SITE_NAME}</p>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <h2>Contact</h2>
+            <ul>
+              <li><a href="mailto:timeandman.contact@gmail.com">timeandman.contact@gmail.com</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Rubriques</h2>
+            <ul>
+              {RUBRIQUES.map((r) => <li><a href={`/${r.slug}/`}>{r.nom}</a></li>)}
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Informations</h2>
+            <ul>
+              <li><a href="/mentions-legales/">Mentions légales</a></li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <h2>Rubriques</h2>
-          <ul>
-            {RUBRIQUES.map((r) => <li><a href={`/${r.slug}/`}>{r.nom}</a></li>)}
-          </ul>
-        </div>
-        <div>
-          <h2>Informations</h2>
-          <ul>
-            <li><a href="/mentions-legales/">Mentions légales</a></li>
-          </ul>
-        </div>
-        <div>
-          <h2>Contact</h2>
-          <ul>
-            <li><a href="mailto:timeandman.contact@gmail.com">timeandman.contact@gmail.com</a></li>
-          </ul>
-        </div>
-        <div class="footer-newsletter">
-          <h2>Newsletter</h2>
-          <p>Reçois un email lors de la publication de nos nouveaux articles.</p>
-          <iframe
-            width="540"
-            height="305"
-            src="https://b5651ae8.sibforms.com/v2/serve/MUIFABqDzNXAB0uQDKRkFLMztD0ccj7CytzYLauaG5S1oZGVLEIOH_hMaTqGsmHSUcBKTMWz-eTXV445Peqz95clEPgzXXWvCfns1eDHQjHGNKzxns4PhT_z8rsK9KjlR6u3NJcgK78yoqHrIcTUx-H1D9njQoywws6S_v8bJelC6n07Q--DiSOoerPhYPZc2caeQQgVc-tOTKB72g=="
-            frameborder="0"
-            scrolling="auto"
-            allowfullscreen
-            title="Inscription à la newsletter Time & Man"
-            loading="lazy"
-          ></iframe>
+
+        <section class="footer-newsletter" aria-labelledby="footer-newsletter-title">
+          <div class="footer-newsletter-copy">
+            <p class="footer-newsletter-eyebrow">La newsletter Time &amp; Man</p>
+            <h2 id="footer-newsletter-title">L'essentiel, directement dans ta boîte mail.</h2>
+            <p>Reçois un email lors de la publication de nos nouveaux articles.</p>
+          </div>
+          <div class="footer-newsletter-form">
+            <iframe
+              src="https://b5651ae8.sibforms.com/v2/serve/MUIFABqDzNXAB0uQDKRkFLMztD0ccj7CytzYLauaG5S1oZGVLEIOH_hMaTqGsmHSUcBKTMWz-eTXV445Peqz95clEPgzXXWvCfns1eDHQjHGNKzxns4PhT_z8rsK9KjlR6u3NJcgK78yoqHrIcTUx-H1D9njQoywws6S_v8bJelC6n07Q--DiSOoerPhYPZc2caeQQgVc-tOTKB72g=="
+              title="Inscription à la newsletter Time &amp; Man"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </section>
+        <div class="footer-bottom">
+          <span>{SITE_NAME}</span>
         </div>
       </div>
     </footer>
