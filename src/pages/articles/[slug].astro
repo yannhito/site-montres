@@ -80,6 +80,7 @@ const aLire = (
       <section class="liens-achat" aria-label="Liens d'achat">
         <h2>Où acheter ?</h2>
         <p class="liens-achat-intro">Retrouve cette montre chez un vendeur tiers ou sur le site officiel :</p>
+        <p class="liens-achat-disclaimer">Les liens cliquables sont destinés à vous rediriger vers les produits présentés dans les articles. Je ne bénéficie d'aucun partenariat commercial avec les marques ou les vendeurs cités et ne perçois aucune commission sur vos achats.</p>
         <div class="liens-achat-actions">
           {d.liens_achat.map((l) => (
             <a class="bouton-achat" href={l.url} target="_blank" rel="noopener noreferrer">{l.nom}</a>
