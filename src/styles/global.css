@@ -149,7 +149,9 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
 
 /* ---------- Pied de page ---------- */
 .site-footer { background: var(--foot-bg); color: var(--foot-ink); margin-top: 2rem; }
-.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.4fr; gap: 2rem; padding-top: 2.75rem; padding-bottom: 2.75rem; font-size: 1rem; }
+.footer-grid { display: grid; grid-template-columns: 1.1fr 1fr 1fr 1.2fr 1.7fr; gap: 2rem; padding-top: 2.75rem; padding-bottom: 2.75rem; font-size: 1rem; }
+.footer-newsletter p { margin: 0 0 .75rem; font-size: .95rem; line-height: 1.4; }
+.footer-newsletter iframe { display: block; width: 100%; max-width: 100%; height: 305px; border: 0; background: #fff; }
 .footer-grid h2 { font-family: var(--head); font-size: 1.05rem; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 .9rem; }
 .footer-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
 .footer-brand { margin: 0; font-family: var(--head); font-size: 1.6rem; letter-spacing: .28em; text-transform: uppercase; }
