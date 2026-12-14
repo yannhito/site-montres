@@ -167,9 +167,9 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
 .footer-column h2,
 .footer-newsletter > h2 {
   font-family: var(--head);
-  font-size: 1.05rem;
-  letter-spacing: .1em;
-  text-transform: uppercase;
+  font-size: 1.7rem;
+  letter-spacing: .02em;
+  text-transform: none;
   line-height: 1.1;
   margin: 0 0 .55rem;
 }
@@ -177,8 +177,6 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
 .site-footer a { color: var(--foot-ink); text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
 .site-footer a:focus-visible { outline-color: var(--foot-ink); }
-
-/* Deux colonnes équilibrées : liens regroupés à gauche, newsletter à droite. */
 .footer-newsletter {
   min-width: 0;
   margin: 0;
@@ -204,10 +202,7 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
   background: #fff;
 }
 @media (max-width: 48rem) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
   .footer-links {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
