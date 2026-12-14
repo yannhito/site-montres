@@ -37,23 +37,25 @@ const path = Astro.url.pathname;
     <footer class="site-footer">
       <div class="wrap">
         <div class="footer-grid">
-          <div class="footer-column">
-            <h2>Rubriques</h2>
-            <ul>
-              {RUBRIQUES.map((r) => <li><a href={`/${r.slug}/`}>{r.nom}</a></li>)}
-            </ul>
-          </div>
-          <div class="footer-column">
-            <h2>Informations</h2>
-            <ul>
-              <li><a href="/mentions-legales/">Mentions légales</a></li>
-            </ul>
-          </div>
-          <div class="footer-column">
-            <h2>Contact</h2>
-            <ul>
-              <li><a href="mailto:timeandman.contact@gmail.com">timeandman.contact@gmail.com</a></li>
-            </ul>
+          <div class="footer-links">
+            <div class="footer-column">
+              <h2>Rubriques</h2>
+              <ul>
+                {RUBRIQUES.map((r) => <li><a href={`/${r.slug}/`}>{r.nom}</a></li>)}
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h2>Informations</h2>
+              <ul>
+                <li><a href="/mentions-legales/">Mentions légales</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h2>Contact</h2>
+              <ul>
+                <li><a href="mailto:timeandman.contact@gmail.com">timeandman.contact@gmail.com</a></li>
+              </ul>
+            </div>
           </div>
           <section class="footer-newsletter" aria-labelledby="footer-newsletter-title">
             <h2 id="footer-newsletter-title">Inscription à la Newsletter</h2>
