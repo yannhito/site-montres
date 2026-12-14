@@ -119,8 +119,8 @@ h3 { font-size: 1.4rem; margin: 1.6rem 0 .4rem; }
 /* ---------- Liens d'achat ---------- */
 .liens-achat { max-width: 44rem; margin: 2rem 0 0; padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); }
 .liens-achat h2 { margin: 0 0 .4rem; font-size: 1.5rem; }
-.liens-achat-intro { margin: -.5rem 0 1rem; color: #fff; font-size: .9rem; line-height: 1.45; }
-.liens-achat-disclaimer { margin: 0 0 1rem; color: var(--muted); font-size: 1rem; font-style: italic; line-height: 1.5; }
+.liens-achat-intro { margin: -.5rem 0 1rem; color: #fff; font-size: 1rem; line-height: 1.45; }
+.liens-achat-disclaimer { margin: 0 0 1rem; color: var(--muted); font-size: .9rem; font-style: italic; line-height: 1.5; }
 
 /* Justification du texte courant sur l'ensemble du site */
 p { text-align: justify; }
