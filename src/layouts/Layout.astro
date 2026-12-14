@@ -38,12 +38,6 @@ const path = Astro.url.pathname;
       <div class="wrap">
         <div class="footer-grid">
           <div class="footer-column">
-            <h2>Contact</h2>
-            <ul>
-              <li><a href="mailto:timeandman.contact@gmail.com">timeandman.contact@gmail.com</a></li>
-            </ul>
-          </div>
-          <div class="footer-column">
             <h2>Rubriques</h2>
             <ul>
               {RUBRIQUES.map((r) => <li><a href={`/${r.slug}/`}>{r.nom}</a></li>)}
@@ -55,13 +49,17 @@ const path = Astro.url.pathname;
               <li><a href="/mentions-legales/">Mentions légales</a></li>
             </ul>
           </div>
+          <div class="footer-column">
+            <h2>Contact</h2>
+            <ul>
+              <li><a href="mailto:timeandman.contact@gmail.com">timeandman.contact@gmail.com</a></li>
+            </ul>
+          </div>
         </div>
 
         <section class="footer-newsletter" aria-labelledby="footer-newsletter-title">
           <div class="footer-newsletter-copy">
-            <p class="footer-newsletter-eyebrow">La newsletter Time &amp; Man</p>
-            <h2 id="footer-newsletter-title">L'essentiel, directement dans ta boîte mail.</h2>
-            <p>Reçois un email lors de la publication de nos nouveaux articles.</p>
+            <h2 id="footer-newsletter-title">Inscription à la Newsletter</h2>
           </div>
           <div class="footer-newsletter-form">
             <iframe
@@ -71,9 +69,6 @@ const path = Astro.url.pathname;
             ></iframe>
           </div>
         </section>
-        <div class="footer-bottom">
-          <span>{SITE_NAME}</span>
-        </div>
       </div>
     </footer>
   </body>
