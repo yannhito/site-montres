@@ -106,7 +106,7 @@ h3 { font-size: 1.4rem; margin: 1.6rem 0 .4rem; }
 .pour-contre li { padding: .45rem 0 .45rem 1.6rem; border-bottom: 1px solid var(--line); position: relative; }
 .pour-contre li::before { position: absolute; left: 0; font-weight: 700; }
 .pour li::before { content: '+'; color: var(--accent); }
-.contre li::before { content: '\2212'; color: var(--muted); }
+.contre li::before { content: '\\2212'; color: var(--muted); }
 @media (max-width: 36rem) { .pour-contre { grid-template-columns: 1fr; } }
 
 .verdict { margin: 2.5rem 0 0; padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--accent); }
@@ -149,18 +149,93 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
 
 /* ---------- Pied de page ---------- */
 .site-footer { background: var(--foot-bg); color: var(--foot-ink); margin-top: 2rem; }
-.footer-grid { display: grid; grid-template-columns: 1.1fr 1fr 1fr 1.2fr 1.7fr; gap: 2rem; padding-top: 2.75rem; padding-bottom: 2.75rem; font-size: 1rem; }
-.footer-newsletter p { margin: 0 0 .75rem; font-size: .95rem; line-height: 1.4; }
-.footer-newsletter iframe { display: block; width: 100%; max-width: 100%; height: 305px; border: 0; background: #fff; }
-.footer-grid h2 { font-family: var(--head); font-size: 1.05rem; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 .9rem; }
-.footer-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
-.footer-brand { margin: 0; font-family: var(--head); font-size: 1.6rem; letter-spacing: .28em; text-transform: uppercase; }
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  padding-top: 2.5rem;
+  padding-bottom: 2rem;
+  font-size: 1rem;
+}
+.footer-grid h2 {
+  font-family: var(--head);
+  font-size: 1.05rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin: 0 0 .85rem;
+}
+.footer-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
 .site-footer a { color: var(--foot-ink); text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
 .site-footer a:focus-visible { outline-color: var(--foot-ink); }
-@media (max-width: 56rem) { .footer-grid { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 34rem) { .footer-grid { grid-template-columns: 1fr; } }
 
+/* La newsletter dispose de sa propre ligne : elle ne comprime plus les liens du footer. */
+.footer-newsletter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 540px);
+  align-items: center;
+  gap: 2rem;
+  padding: 1.75rem 0;
+  border-top: 1px solid rgba(232, 236, 238, .2);
+}
+.footer-newsletter-copy { max-width: 36rem; }
+.footer-newsletter-eyebrow {
+  margin: 0 0 .35rem;
+  color: #aab8c0;
+  font-family: var(--head);
+  font-size: .9rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  text-align: left;
+}
+.footer-newsletter-copy h2 {
+  margin: 0 0 .45rem;
+  font-family: var(--head);
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  line-height: 1.1;
+}
+.footer-newsletter-copy > p:last-child {
+  margin: 0;
+  color: #c3cdd2;
+  font-size: .98rem;
+  text-align: left;
+}
+.footer-newsletter-form {
+  width: 100%;
+  max-width: 540px;
+  justify-self: end;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #fff;
+}
+.footer-newsletter iframe {
+  display: block;
+  width: 100%;
+  height: 305px;
+  border: 0;
+  background: #fff;
+}
+.footer-bottom {
+  padding: 1rem 0 1.25rem;
+  border-top: 1px solid rgba(232, 236, 238, .2);
+  color: #aab4ba;
+  font-family: var(--head);
+  font-size: .9rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.footer-bottom span { display: block; }
+
+@media (max-width: 48rem) {
+  .footer-newsletter { grid-template-columns: 1fr; gap: 1.1rem; }
+  .footer-newsletter-form { justify-self: start; max-width: 540px; }
+}
+@media (max-width: 36rem) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem 1rem; }
+  .footer-column:first-child { grid-column: 1 / -1; }
+  .footer-newsletter { padding: 1.5rem 0; }
+  .footer-newsletter iframe { height: 305px; }
+}
 .sr-only {
   position: absolute;
   width: 1px;
