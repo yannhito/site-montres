@@ -151,10 +151,11 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
 .site-footer { background: var(--foot-bg); color: var(--foot-ink); margin-top: 2rem; }
 .footer-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 2rem;
+  grid-template-columns: minmax(130px, .85fr) minmax(120px, .75fr) minmax(190px, 1.25fr) minmax(300px, 2fr);
+  align-items: start;
+  gap: 1.75rem;
   padding-top: 2.5rem;
-  padding-bottom: 2rem;
+  padding-bottom: 2.5rem;
   font-size: 1rem;
 }
 .footer-grid h2 {
@@ -169,32 +170,28 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
 .site-footer a:hover { text-decoration: underline; }
 .site-footer a:focus-visible { outline-color: var(--foot-ink); }
 
-/* Newsletter centrée dans une largeur maîtrisée, sans grands espaces latéraux. */
+/* La newsletter partage la même ligne et le même alignement que les trois colonnes. */
 .footer-newsletter {
-  width: min(100%, 680px);
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  justify-items: center;
-  gap: .75rem;
-  padding: 1.5rem 0 1.75rem;
-  border-top: 1px solid rgba(232, 236, 238, .2);
-}
-.footer-newsletter-copy {
-  width: 100%;
-  text-align: center;
-}
-.footer-newsletter-copy h2 {
+  min-width: 0;
   margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: .75rem;
+}
+.footer-newsletter > h2 {
+  margin: 0 0 .85rem;
   font-family: var(--head);
-  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  font-size: 1.05rem;
+  letter-spacing: .1em;
   line-height: 1.1;
-  text-align: center;
+  text-transform: uppercase;
+  text-align: left;
 }
 .footer-newsletter-form {
   width: 100%;
   max-width: 460px;
-  justify-self: center;
   overflow: hidden;
   border-radius: 6px;
   background: #fff;
@@ -206,10 +203,26 @@ main.wide .fiche, main.wide .pour-contre, main.wide .verdict, main.wide .liens-a
   border: 0;
   background: #fff;
 }
+@media (max-width: 58rem) {
+  .footer-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.75rem 1.25rem;
+  }
+  .footer-newsletter {
+    grid-column: 1 / -1;
+    max-width: 460px;
+    width: 100%;
+    margin: .25rem auto 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(232, 236, 238, .2);
+  }
+  .footer-newsletter > h2 { text-align: center; }
+  .footer-newsletter-form { margin: 0 auto; }
+}
 @media (max-width: 36rem) {
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem 1rem; }
-  .footer-newsletter { padding: 1.35rem 0 1.5rem; }
-  .footer-newsletter-form { max-width: 460px; }
+  .footer-column:first-child { grid-column: 1 / -1; }
+  .footer-newsletter { grid-column: 1 / -1; padding-top: 1.35rem; }
   .footer-newsletter iframe { height: 305px; }
 }
 .sr-only {
